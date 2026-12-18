@@ -1,10 +1,10 @@
 import csv
 import click
 
-from flask import Blueprint
 from .models import Opinion
 
 from . import db
+
 
 @click.command('load_opinions')
 def load_opinions_command():
